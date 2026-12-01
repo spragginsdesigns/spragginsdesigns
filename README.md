@@ -4,6 +4,11 @@
 
 I'm an expert at directing AI agents. I know how to brief them properly, how to review their work, and when to stop one that's headed the wrong way. I built LineCrush's self-sustaining, self-improving AI engineering fleet and C2, our replacement for Linear.
 
+Two ways to look inside my engineering work:
+
+- [Follow a LineCrush agent change into an iOS release](./engineering/linecrush-agent-fleet). Walk from an issue to the version customers received.
+- [Replay a SureWord billing bug](./engineering/sureword-membership). Run a dependency-free example of a refund reversal and see what happens when an older event arrives late.
+
 LineCrush, SureWord, and Gunmetal Orbit all have real users and earn revenue. LineCrush and SureWord have free and paid plans.
 
 LineCrush is stable and [doesn't need me full time anymore](https://www.spragginsdesigns.xyz/blog/2026-11-19-linecrush-doesnt-need-me-full-time-anymore). What I love is building and learning new things, so I'm looking for my next full-time, hands-on engineering job on a team.
