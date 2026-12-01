@@ -4,10 +4,12 @@
 
 I'm an expert at directing AI agents. I know how to brief them properly, how to review their work, and when to stop one that's headed the wrong way. I built LineCrush's self-sustaining, self-improving AI engineering fleet and C2, our replacement for Linear.
 
-Two ways to look inside my engineering work:
+## Engineering walkthroughs
 
 - [Follow a LineCrush agent change into an iOS release](./engineering/linecrush-agent-fleet). Walk from an issue to the version customers received.
 - [Replay a SureWord billing bug](./engineering/sureword-membership). Run a dependency-free example of a refund reversal and see what happens when an older event arrives late.
+- [See how FileSteward reviews AI-proposed file changes](./engineering/filesteward-file-review). Run the case where a file changes after you approve a rename.
+- [Follow a CPR booking onto the right roster](./engineering/savealife-registration). See how I rebuilt a client’s registration workflow after the Red Cross portal changed.
 
 LineCrush, SureWord, and Gunmetal Orbit all have real users and earn revenue. LineCrush and SureWord have free and paid plans.
 
