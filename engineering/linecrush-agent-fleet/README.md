@@ -18,3 +18,16 @@ Look up version **2.9.0** in the iOS app's version history. The release added fi
 I wanted the issue, the run and the evidence in the same place. Moving everything at once would have made the tracker migration a dependency for every job already running. I put an interface in front of the workers first, then imported and checked roughly 19,000 historical issues while the fleet kept shipping.
 
 On November 17, 2026, the fleet had completed 14,111 jobs. Of those, 10,745 had a recorded commit link. A completed job, a linked commit and a released feature answer three different questions. That's why I kept them separate in C2. [Fleet snapshot and published work](https://github.com/spragginsdesigns#shipped) · [How the fleet changed my day-to-day work](https://www.spragginsdesigns.xyz/blog/2026-11-19-linecrush-doesnt-need-me-full-time-anymore)
+
+## Two failures you can replay
+
+From this directory, run these with Python 3 and Git. Both fit on a laptop. I wrote them as small public examples of failures we saw building the fleet and C2.
+
+```sh
+python3 replay_resume.py
+python3 test_dependencies.py
+```
+
+The [Git replay](./replay_resume.py) makes a local commit and leaves an uncommitted test log in a temporary checkout. It opens a fresh clone and the original directory with the same remembered commit ID. Only one has both pieces of work. In September a Claude worker came back 22 seconds after a usage pause and hit exactly this distinction.
+
+The [dependency tests](./test_dependencies.py) model the queue in memory with SQLite. Two requests arrive for a blocked issue, its blocker finishes without sending a third, and one job should start. A second test puts 55 blocked issues ahead of one ready issue. A third interrupts the transaction after the job insert and checks that retry still works. Our production fix was tested against PostgreSQL. This smaller model only handles requests to start work and has no model provider or network dependency.

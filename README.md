@@ -1,92 +1,35 @@
-# Austin Spraggins
+# Hey, I'm Austin Spraggins
 
-**Co-Founder & CTO at LineCrush · Product engineering, applied AI, and developer tools**
+I'm a software engineer in Fresno, California. I met Jay Raynor through a full-stack job at a gelato shop. We built LineCrush together, from the first searchable player cards to a sports research business with paying customers. I started our SwiftUI and Kotlin apps and took them through store review. I also built the fleet of coding agents and C2, the tracker Jay and I use to keep shipping them.
 
-I'm an expert at directing AI agents. I know how to brief them properly, how to review their work, and when to stop one that's headed the wrong way. I built LineCrush's self-sustaining, self-improving AI engineering fleet and C2, our replacement for Linear.
+I'm still a co-founder and CTO, and I'm looking for my next full-time, hands-on engineering job. I like building with people I can learn from. [Why I'm stepping back from the day-to-day](https://www.spragginsdesigns.xyz/blog/2026-11-19-linecrush-doesnt-need-me-full-time-anymore) · [Résumé](https://www.spragginsdesigns.xyz/resume) · [Email me](mailto:spragginsdesigns@gmail.com)
 
-## Engineering walkthroughs
+## The fleet and C2
 
-- [Follow a LineCrush agent change into an iOS release](./engineering/linecrush-agent-fleet). Walk from an issue to the version customers received.
-- [Replay a SureWord billing bug](./engineering/sureword-membership). Run a dependency-free example of a refund reversal and see what happens when an older event arrives late.
-- [See how FileSteward reviews AI-proposed file changes](./engineering/filesteward-file-review). Run the case where a file changes after you approve a rename.
-- [Follow a CPR booking onto the right roster](./engineering/savealife-registration). See how I rebuilt a client’s registration workflow after the Red Cross portal changed.
+I built both from a terminal running Claude Code and Codex. I planned the architecture, wrote the skills and custom commands the agents use, and reviewed their code. One of my commands is `/prove-it`. We once shipped a database fix that passed when we ran the SQL by hand. The app's account-link handler still failed before it reached that SQL. I changed what we asked the agents to demonstrate and had the fix checked by actually linking an account.
 
-LineCrush, SureWord, and Gunmetal Orbit all have real users and earn revenue. LineCrush and SureWord have free and paid plans.
+- **An agent could resume the right conversation in the wrong checkout.** One worker hit a usage limit with a local commit it hadn't pushed. It came back 22 seconds later and could tell you all about a fix that had disappeared from disk. I'd built Codex recovery around keeping the session and working tree together. A fix through the fleet brought the same behavior to Claude. You can try it with a real Git commit and a log that only exists on disk. [Run the Git replay](./engineering/linecrush-agent-fleet/replay_resume.py)
+- **Two requests for the same job could turn into zero jobs.** In C2, the tracker I built to replace Linear, a request to start an issue could arrive while its dependency was still open. If the worker marked that request handled, finishing the dependency never woke the issue back up. I kept blocked requests pending, then created the job and acknowledged its requests in one database transaction. The public example lets you interrupt those writes, retry them, and check how many jobs you actually got. [Run the dependency tests](./engineering/linecrush-agent-fleet/test_dependencies.py)
 
-LineCrush is stable and [doesn't need me full time anymore](https://www.spragginsdesigns.xyz/blog/2026-11-19-linecrush-doesnt-need-me-full-time-anymore). What I love is building and learning new things, so I'm looking for my next full-time, hands-on engineering job on a team.
-
-I started the LineCrush codebase in 2024, and Jay and I grew it into a paid sports research product. I built real-time delivery for research and alerts, led the live auth migration across web and mobile, automated backend releases, and shipped our ChatGPT integration.
-
-I started both native apps from scratch and wrote their first month of code in SwiftUI and Kotlin with Jetpack Compose. I kept coding after launch, including updates to the research cards across all three clients and on-device answer narration on iOS. The fleet I built has written most of the later feature code. I own releases and store review for both apps.
-
-The fleet rarely needs a person to step in. As of November 17, 2026, it had completed **14,111 jobs**, including **10,745 with a recorded commit link**. I led the move from Linear to C2 and brought over roughly **19,000 historical issues** while active work kept moving. [LineCrush engineering case study](https://www.spragginsdesigns.xyz/work/linecrush)
-
-I created SureWord and shipped the web, Android, iPhone, iPad, and Mac apps myself. I built the Scripture retrieval that supplies exact verse text to the AI, the memory controls that let readers decide what carries into their next study, and one membership across Stripe, Apple, and Google Play. SureWord has a free plan and optional Pro. New accounts were up in the first 18 days of November 2026 compared with the same period in October. [SureWord engineering case study](https://www.spragginsdesigns.xyz/work/sureword)
-
-I designed and developed Gunmetal Orbit in Godot and took it from first playable to a paid Steam launch in 67 days. I built the Steam release pipeline and a test that plays the exported game from launch through mining, combat, and banking ore. I shipped Windows and native Linux builds, added a signed and notarized macOS release, and fixed a controller bug I found on my own Steam Deck. Steamworks records paid sales. [Gunmetal Orbit case study](https://www.spragginsdesigns.xyz/work/game-development#gunmetal-orbit)
-
-I'm based in Fresno, California. [My resume](https://www.spragginsdesigns.xyz/resume)
+I built C2 alongside the running fleet. I wrote the contract for claiming an issue first, then worked across terminal sessions on the tracker client, the storage layer and the tools the agents could call. That let me move callers over before switching the data. We kept the old issue numbers and brought 14,025 job records across at cutover. By November 17, 2026, the fleet had completed 14,111 jobs, 10,745 with a recorded commit link. For one change you can actually see on a phone, follow the first-quarter leaders feature into LineCrush for iOS 2.9.0. [Release walkthrough](./engineering/linecrush-agent-fleet) · [App Store](https://apps.apple.com/us/app/linecrush-sports-research/id6774968606) · [Google Play](https://play.google.com/store/apps/details?id=com.linecrush.android)
 
 ## Shipped
 
-| Product | What it is | Where |
-| --- | --- | --- |
-| **Agent fleet and C2** | AI engineering fleet that takes work from investigation through release, with C2 tracking the issue, the work, and the evidence. | [Fleet and C2 case study](https://www.spragginsdesigns.xyz/work/linecrush#c2) |
-| **LineCrush trading infrastructure** | I built the paper-trading engine and took it live across multiple venues. I handled partial fills and uncertain order responses so the engine could guard against duplicates. I also shipped AI-assisted order entry with human approval. | [Trading infrastructure case study](https://www.spragginsdesigns.xyz/work/linecrush#trading-infrastructure) |
-| **LineCrush** | Sports research platform with a Next.js and TypeScript web app, Python data services, PostgreSQL, Redis, and a ChatGPT integration built on MCP. I wrote the foundations of the SwiftUI iOS and Kotlin/Jetpack Compose Android apps and took both through store review and release. | [Web](https://www.linecrush.com) · [App Store](https://apps.apple.com/us/app/linecrush-sports-research/id6774968606) · [Google Play](https://play.google.com/store/apps/details?id=com.linecrush.android) · [ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad6200f5d308191826093af74536aa2) |
-| **SureWord** | Personal Bible study with exact Scripture quotations, an offline KJV reader, synced notes, and user-controlled memory. I built the Next.js web app and backend, Expo/React Native Android app, and SwiftUI apps for iPhone, iPad, and Mac. Free plan with optional Pro. | [Case study](https://www.spragginsdesigns.xyz/work/sureword) · [Web](https://sureword.app) · [Google Play](https://play.google.com/store/apps/details?id=com.spragginsdesigns.sureword) · [App Store](https://apps.apple.com/app/id6820260211) |
-| **Gunmetal Orbit** | I designed, developed, and released a commercial space-mining roguelite in Godot for Windows, Linux/Steam Deck, and Apple silicon Macs. I shipped Steam Cloud and 34 achievements, with over 100 post-launch Steam-channel version entries in the changelog. | [Steam](https://store.steampowered.com/app/4975430) · [Changelog](https://games.linecrush.com/gunmetal-orbit/changelog) |
+**LineCrush** is where Jay and I learned to do this together. One of my backend projects started as a paper-trading engine and grew into live execution across multiple venues. A partial fill already changes your position. And if a reply goes missing, sending the same order again can buy it twice. I built reconciliation and duplicate-order protection for those cases. Jay brought the trading expertise. [LineCrush](https://www.linecrush.com) · [Trading case study](https://www.spragginsdesigns.xyz/work/linecrush#trading-infrastructure)
 
-## More of the engineering
+**SureWord** is the Bible study app I built for web, Android, iPhone, iPad and Mac. One billing bug I fixed could leave a paying reader on Free after Apple reversed a refund. Restoring Pro on every reversal would have introduced the opposite bug. What if last month's reversal showed up *after this month's refund*? The fix checks which purchase Apple is talking about. These are the two cases in my public replay. [Reducer and tests](./engineering/sureword-membership) · [SureWord](https://sureword.app)
 
-- **LineCrush performance.** I profiled Picks in DevTools and cut GPU compositing layers from 360 to 80. One player headshot went from about 238 KB to 3 KB. The March 16, 2026 desktop production snapshot recorded a Vercel Real Experience Score of 100. [Performance case study](https://www.spragginsdesigns.xyz/work/linecrush#platform)
-- **LineCrush reliability.** I moved long-running Discord bot work into background workers and fixed a rollout regression in reply delivery. The follow-up passed all 39 database assertions across seven scenarios. I also built off-host backups. A restore recovered a Git checkout with six commits that had never been pushed. [Discord work](https://www.spragginsdesigns.xyz/work/linecrush#integrations) · [Recovery](https://www.spragginsdesigns.xyz/work/linecrush#production)
-- **SureWord notes and text scaling.** I made late AI edits respect newer drafts and kept formatting intact across editors. The Android release check recovered an AI edit after an immediate close and reopen. I also built text scaling across clients. The release checks covered narrow web layouts and doubled Android system text. [Notes and accessibility](https://www.spragginsdesigns.xyz/work/sureword#notes-accessibility)
+```js
+assert.deepEqual(replay(renewal, refund, reversal), reversal);
+assert.deepEqual(replay(refund, { ...reversal, period: 1 }), refund);
+```
 
-## Recent builds
+**Gunmetal Orbit** is my space mining game. I built it in Godot and got it onto Steam in 67 days. Then I shipped a build whose executable returned a good exit code even though the game logged 27 script errors at startup. A mod plugin had rewritten the scripts during export. I disabled it and shipped the hotfix that day. The release check now plays the exported game all the way through launching, mining ore, fighting and banking the cargo. I want to know a player can get back to the station with something to sell. [Steam](https://store.steampowered.com/app/4975430) · [Release history](https://games.linecrush.com/gunmetal-orbit/changelog)
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [Ghostcount](https://github.com/spragginsdesigns/ghostcount) | Read-only backing check for the NEAR Intents contract. Its replay of a September 2026 incident flags the first unbacked balance 39.8 hours before the problem was identified. Every published claim has a runnable check. [Live dashboard](https://spragginsdesigns.github.io/ghostcount/) | JavaScript, Rust contract, NEAR RPC |
-| [Jury Swarm](https://github.com/spragginsdesigns/jury-swarm) | AI judges on their own NEAR accounts rank hackathon entries and stake on their rankings in an on-chain market. Published backtest on six past hackathons, including where it failed. [Live app](https://spragginsdesigns.github.io/jury-swarm/) | JavaScript, Rust contract, LLM APIs |
-| [Sideline](https://github.com/spragginsdesigns/sideline) | Fleet-built hackathon prototype for youth sports finances, with invoice and payout flows in the PayPal sandbox | Next.js, PayPal and webhooks |
-| [FileSteward AI](https://github.com/spragginsdesigns/filesteward-ai-releases/releases/tag/v0.15.0) | I built an Android file assistant that resumes interrupted work and asks for review when it can't tell whether a move finished. The source for this prerelease has tests for both. | Kotlin, Android |
-| [Two Cities Off Road](https://twocitiesoffroad.com/) | I built the live site and an editor the owner can use to update the catalog, gallery, and homepage. The editor shows when the saved version is live. [Live version](https://twocitiesoffroad.com/build.json) | Next.js, Cloudflare Workers and D1 |
-| [FormUp](https://github.com/spragginsdesigns/soccer-team-management) | I built a youth-team app with player assessments, schedules, messaging, coach-approved roles, and read-only parent and player portals. [Live web app](https://soccer-team-management-umber.vercel.app/) | Next.js, Convex |
-| [Cut Loose](https://spragginsdesigns.itch.io/cut-loose) | I directed the solo Epic AI MegaJam entry and took it from scaffold to Windows release in four days. My first full playthrough found four problems after 85 tests passed. | Unreal Engine 5.8, C++ |
-| [Clearline](https://github.com/spragginsdesigns/clearline) | Open-source site for publishing drug-checking results, built for harm reduction | Next.js, Bun |
-| [react-steam-deck](https://www.npmjs.com/package/react-steam-deck) | Zero-dependency Steam Deck frame component for React, on npm | TypeScript, SVG |
-| [tty7](https://github.com/l0ng-ai/tty7) | Three of my PRs merged upstream. I have five more open, including one draft. [See each PR's status](#tty7-pull-requests) | Rust |
+## Code you can dig into
 
-## tty7 pull requests
+- **tty7, Rust.** If you typed `exit` in SSH, you could get a stray `^U` at your local prompt. The terminal remembered the line you'd *already submitted* and sent a cleanup keystroke to the shell that took over. I fixed where that record ends while preserving anything you type after Enter. You can read the merged diff and the tests that inspect what the terminal sends. [Merged patch](https://github.com/l0ng-ai/tty7/pull/877/files) · [All my tty7 contributions](https://github.com/l0ng-ai/tty7/pulls?q=is%3Apr+author%3Aspragginsdesigns)
+- **FileSteward AI, Android.** You approve two renames. Another app edits the second file just after the first rename succeeds. FileSteward has to tell you exactly which change it made and which file now needs your review. There's a small reproduction that changes the file between writes. [Run the four cases](./engineering/filesteward-file-review)
+- **SaveALife CPR, Python.** After the Red Cross changed its registration portal, I rebuilt the integration that gets a Bookeo customer onto the instructor's roster. A course name and a date look like a match until two locations teach the same class on the same Saturday. [Follow one booking](./engineering/savealife-registration)
 
-**Merged upstream**
-
-- [#694 · Kimi Code support](https://github.com/l0ng-ai/tty7/pull/694). I added detection, status hooks, and session resume while preserving existing settings.
-- [#877 · Terminal session-exit fix](https://github.com/l0ng-ai/tty7/pull/877). I fixed input still being sent after a session exited.
-- [#1164 · Jump to the agent waiting longest](https://github.com/l0ng-ai/tty7/pull/1164). I built a shortcut that works across windows.
-
-**Open as of November 19, 2026**
-
-- [#1163 · Theme catalog](https://github.com/l0ng-ai/tty7/pull/1163)
-- [#1165 · Agent settings](https://github.com/l0ng-ai/tty7/pull/1165)
-- [#1166 · Pane names and title strips](https://github.com/l0ng-ai/tty7/pull/1166)
-- [#1167 · Reply to a waiting agent on mobile](https://github.com/l0ng-ai/tty7/pull/1167)
-- [#1174 · Mobile Projects launcher](https://github.com/l0ng-ai/tty7/pull/1174), open draft
-
-I published [react-steam-deck](https://www.npmjs.com/package/react-steam-deck) on npm and open-sourced MCP servers for [Neon Postgres](https://github.com/spragginsdesigns/neon-pg-mcp-server) and [Perplexity search](https://github.com/spragginsdesigns/perplexity-mcp-server).
-
-## How I work
-
-I build with Claude Code and Codex every day. I wrote the skills and workflows our fleet follows to investigate an issue, plan the change, implement it, verify it in the running product, review the diff, and ship. I design tool permissions around the work each agent needs to do. Our public ChatGPT MCP server exposes five read-only research tools, and sensitive decisions stay with a person.
-
-- **Applied AI:** agent orchestration, tool use and MCP servers, multi-model features with validation and fallbacks, retrieval and vector search, vision/OCR, review and proof gates.
-- **Product engineering:** TypeScript, React, Next.js, Node.js, Python, PostgreSQL, Redis, REST and real-time systems.
-- **Native and games:** SwiftUI, Kotlin/Jetpack Compose, React Native/Expo, Godot, Unreal Engine 5.
-- **Delivery:** AWS, Vercel, Docker, Linux, GitHub Actions, and release automation for the App Store, Google Play, and Steam.
-
-[![LineCrush coding activity](https://wakatime.com/badge/github/spragginsdesigns/Context-Pro-AI.svg)](https://wakatime.com/badge/github/spragginsdesigns/Context-Pro-AI)
-
-## Connect
-
-[Portfolio](https://www.spragginsdesigns.xyz) · [Resume](https://www.spragginsdesigns.xyz/resume) · [LinkedIn](https://www.linkedin.com/in/spragginsdesigns/) · [X](https://x.com/spragginsdesign) · [itch.io](https://spragginsdesigns.itch.io/) · spragginsdesigns@gmail.com
+[More of my work](https://www.spragginsdesigns.xyz) · [LinkedIn](https://www.linkedin.com/in/spragginsdesigns/) · [Games on itch.io](https://spragginsdesigns.itch.io/)
