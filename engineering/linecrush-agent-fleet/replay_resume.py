@@ -1,5 +1,12 @@
-"""Replay what a resumed session can see in a fresh or retained Git checkout."""
+"""Replay a usage pause before and after the resume fix.
 
+A worker commits a fix it hasn't pushed and leaves a test log on disk, then
+pauses. Before the fix, cleanup deleted its checkout and the resumed worker got
+a fresh clone. After the fix, a requeue keeps the session and its checkout
+together, so the resumed worker finds both pieces of work.
+"""
+
+import shutil
 from pathlib import Path
 from subprocess import run
 from tempfile import TemporaryDirectory
@@ -14,34 +21,51 @@ def git(directory, *args):
     return result.stdout.strip()
 
 
-def replay(root):
-    # "upstream" never receives the worker's commit.
-    upstream = root / "upstream"
-    upstream.mkdir()
-    git(upstream, "init", "-q")
-    git(upstream, "commit", "--allow-empty", "-qm", "Starting point")
+EVIDENCE = "checked the fix locally\n"
 
+
+def work_then_pause(root, upstream):
+    """The worker's commit and log exist only in its own checkout."""
     workspace = root / "worker"
     git(root, "clone", "--quiet", str(upstream), str(workspace))
     (workspace / "fix.txt").write_text("the fix\n", encoding="utf-8")
     git(workspace, "add", "fix.txt")
     git(workspace, "commit", "-qm", "Local fix")
-    remembered_commit = git(workspace, "rev-parse", "HEAD")
-    evidence = "checked the fix locally\n"
-    (workspace / "check.log").write_text(evidence, encoding="utf-8")
+    (workspace / "check.log").write_text(EVIDENCE, encoding="utf-8")
+    return {"session_commit": git(workspace, "rev-parse", "HEAD"), "workspace": workspace}
 
-    fresh = root / "fresh"
+
+def requeue(root, upstream, job, *, keep_workspace):
+    """Where the resumed worker lands."""
+    if keep_workspace:
+        return job["workspace"]
+    shutil.rmtree(job["workspace"])
+    fresh = root / "worker"
     git(root, "clone", "--quiet", str(upstream), str(fresh))
-    for label, checkout in [("Fresh clone", fresh), ("Original checkout", workspace)]:
-        has_commit = git(checkout, "rev-parse", "HEAD") == remembered_commit
-        log = checkout / "check.log"
-        has_log = log.exists() and log.read_text(encoding="utf-8") == evidence
-        print(f"{label}: remembered HEAD = {has_commit}, local evidence = {has_log}")
-        expected = checkout == workspace
-        if (has_commit, has_log) != (expected, expected):
-            raise RuntimeError(f"Unexpected Git state in {label}")
+    return fresh
+
+
+def what_the_resumed_worker_sees(checkout, job):
+    has_commit = git(checkout, "rev-parse", "HEAD") == job["session_commit"]
+    log = checkout / "check.log"
+    has_log = log.exists() and log.read_text(encoding="utf-8") == EVIDENCE
+    return has_commit, has_log
+
+
+def replay(root, *, keep_workspace):
+    upstream = root / "upstream"  # Never receives the worker's commit.
+    upstream.mkdir()
+    git(upstream, "init", "-q")
+    git(upstream, "commit", "--allow-empty", "-qm", "Starting point")
+    job = work_then_pause(root, upstream)
+    checkout = requeue(root, upstream, job, keep_workspace=keep_workspace)
+    return what_the_resumed_worker_sees(checkout, job)
 
 
 if __name__ == "__main__":
-    with TemporaryDirectory() as directory:
-        replay(Path(directory))
+    for label, keep in [("Before the fix", False), ("After the fix", True)]:
+        with TemporaryDirectory() as directory:
+            has_commit, has_log = replay(Path(directory), keep_workspace=keep)
+        print(f"{label}: remembered commit = {has_commit}, test log = {has_log}")
+        if (has_commit, has_log) != (keep, keep):
+            raise SystemExit(f"Unexpected Git state: {label}")

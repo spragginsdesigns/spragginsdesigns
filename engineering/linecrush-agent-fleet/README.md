@@ -21,13 +21,13 @@ On November 17, 2026, the fleet had completed 14,111 jobs. Of those, 10,745 had 
 
 ## Two failures you can replay
 
-From this directory, run these with Python 3 and Git. Both fit on a laptop. I wrote them as small public examples of failures we saw building the fleet and C2.
+From this directory, run these with Python 3 and Git. Both fit on a laptop. Each one runs the failure the way it happened first, then the fix, so you can see the difference.
 
 ```sh
 python3 replay_resume.py
 python3 test_dependencies.py
 ```
 
-The [Git replay](./replay_resume.py) makes a local commit and leaves an uncommitted test log in a temporary checkout. It opens a fresh clone and the original directory with the same remembered commit ID. Only one has both pieces of work. In September a Claude worker came back 22 seconds after a usage pause and hit exactly this distinction.
+The [Git replay](./replay_resume.py) makes a local commit and leaves an uncommitted test log in the worker's checkout, then pauses the job. Before the fix, cleanup deleted that checkout and the resumed worker got a fresh clone, with neither piece of work. After the fix, the requeue keeps the session and its checkout together. In September a Claude worker came back 22 seconds after a usage pause and hit exactly this.
 
-The [dependency tests](./test_dependencies.py) model the queue in memory with SQLite. Two requests arrive for a blocked issue, its blocker finishes without sending a third, and one job should start. A second test puts 55 blocked issues ahead of one ready issue. A third interrupts the transaction after the job insert and checks that retry still works. Our production fix was tested against PostgreSQL. This smaller model only handles requests to start work and has no model provider or network dependency.
+The [dependency tests](./test_dependencies.py) model the queue in memory with SQLite. Two requests arrive for a blocked issue and its blocker finishes without sending another. The old behavior marked those requests handled and never started the job. The fix starts exactly one. The next pair puts 55 blocked issues ahead of one ready issue with a poll that looks at 50. Oldest first, the ready issue never comes up. Runnable work first, it starts right away. The last test interrupts the transaction after the job insert and checks that a retry still works. C2 already wrote those two things together, and both fixes kept that true. Our production fix was tested against PostgreSQL. This smaller model only handles requests to start work and has no model provider or network dependency.
