@@ -2,7 +2,7 @@
 
 I'm a software engineer in Fresno, California. I met Jay Raynor through a full-stack job at a gelato shop. We built LineCrush together, from the first searchable player cards to a sports research business with paying customers. I started our SwiftUI and Kotlin apps and took them through store review. I also built the fleet of coding agents and C2, the tracker Jay and I use to keep shipping them, making the codebase semi-autonomous, and almost entirely autonomous, aside from human reviews and human-only decisions. 
 
-I'm still a co-founder and CTO, and I'm looking for my next full-time, hands-on engineering job. I like building with people I can learn from. [Why I'm stepping back from the day-to-day](https://www.spragginsdesigns.xyz/blog/2026-11-19-linecrush-doesnt-need-me-full-time-anymore) · [Résumé](https://www.spragginsdesigns.xyz/resume) · [Email me](mailto:spragginsdesigns@gmail.com)
+I'm still a co-founder and CTO, and I'm looking for my next full-time, hands-on engineering job. I am no longer working day-to-day with LineCrush and I have little interest in making a new startup. I want to work with a company I really like and respect and will be where I can work there the rest of my life. I like building with people I can learn from and are on the cutting edge of everything and learn new things everyday. [Why I'm stepping back from the day-to-day](https://www.spragginsdesigns.xyz/blog/2026-11-19-linecrush-doesnt-need-me-full-time-anymore) · [Résumé](https://www.spragginsdesigns.xyz/resume) · [Email me](mailto:spragginsdesigns@gmail.com)
 
 ## The fleet and C2
 
