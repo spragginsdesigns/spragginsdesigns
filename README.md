@@ -1,3 +1,5 @@
+[![Sierra Nevada sunset](./sierra.jpg)](https://www.spragginsdesigns.xyz/)
+
 # Hey, I'm Austin Spraggins
 
 I'm a software engineer in Fresno, California. I met Jay Raynor through a full-stack job at a gelato shop. We built LineCrush together, from the first searchable player cards to a sports research business with paying customers. I started our SwiftUI and Kotlin apps and took them through store review. I also built the fleet of coding agents and C2, the tracker Jay and I use to keep shipping them, making the codebase semi-autonomous, and almost entirely autonomous, aside from human reviews and human-only decisions. 
