@@ -1,4 +1,4 @@
-[![Sierra Nevada sunset](./sierra.jpg)](https://www.spragginsdesigns.xyz/)
+[![Austin Spraggins, Co-Founder & CTO at LineCrush, Senior Software Engineer](./sierra.jpg)](https://www.spragginsdesigns.xyz/)
 
 # Hey, I'm Austin Spraggins
 
