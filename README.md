@@ -1,14 +1,14 @@
-[![Austin Spraggins, Co-Founder & CTO at LineCrush, Senior Software Engineer](./sierra.jpg)](https://www.spragginsdesigns.xyz/)
+[![Austin Spraggins, Co-Founder & Former CTO at LineCrush, Senior Software Engineer](./sierra.jpg)](https://www.spragginsdesigns.xyz/)
 
 # Hey, I'm Austin Spraggins
 
-I'm a software engineer in Fresno, California. I met Jay Raynor through a full-stack job at a gelato shop, and we built LineCrush together, from the first searchable player cards to a sports research business with paying customers. I started our SwiftUI and Kotlin apps and took them through store review. I also built the fleet of coding agents we ship with, and C2, the tracker Jay and I use to run it.
+I'm a software engineer in Fresno, California. I met Jay Raynor through a full-stack job at a gelato shop, and we built LineCrush together, from the first searchable player cards to a sports research business with paying customers. I started our SwiftUI and Kotlin apps and took them through store review. I also built the fleet of coding agents that ships updates and C2, the tracker Jay and I used to run it.
 
-I'm still a co-founder, but LineCrush doesn't need me day to day anymore, so I'm looking for my next full-time, hands-on engineering job. I have little interest in making a new startup. I want to work at a company I really like and respect, somewhere I could stay the rest of my life, with people I can learn from who are on the cutting edge. [Why I'm stepping back from the day-to-day](https://www.spragginsdesigns.xyz/blog/2026-11-19-linecrush-doesnt-need-me-full-time-anymore) · [Résumé](https://www.spragginsdesigns.xyz/resume) · [Email me](mailto:spragginsdesigns@gmail.com)
+I’m LineCrush’s co-founder and former CTO. I’m looking for my next full-time, hands-on engineering job. I have little interest in making a new startup. I want to work at a company I really like and respect, somewhere I could stay the rest of my life, with people I can learn from who are on the cutting edge. [Why I'm stepping back from the day-to-day](https://www.spragginsdesigns.xyz/blog/2026-11-19-linecrush-doesnt-need-me-full-time-anymore) · [Résumé](https://www.spragginsdesigns.xyz/resume) · [Email me](mailto:spragginsdesigns@gmail.com)
 
 ## The fleet and C2
 
-I built the 24/7 Claude Code and Codex fleet that Jay and I use to ship LineCrush. The agents write and test the patches. I designed the workflow and the checks they have to pass, and Jay and I oversee releases together. By November, 2,853 fleet-authored commits reached our production branch in one month, about 95 a day excluding merges.
+I built the 24/7 Claude Code and Codex fleet that Jay and I used to ship LineCrush. The agents write and test the patches. I designed the workflow and the checks they have to pass, and Jay and I oversaw releases together. By November, 2,853 fleet-authored commits reached our production branch in one month, about 95 a day excluding merges.
 
 I also built C2, the tracker that replaced Linear. We had roughly 19,000 issues to move and the agents were still picking up work, so I moved the workers first. I gave them one way to claim an issue and report what they shipped, then switched that over to C2. We kept our issue numbers. [Engineering case study](https://www.spragginsdesigns.xyz/work/linecrush#c2)
 
