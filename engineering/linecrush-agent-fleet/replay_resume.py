@@ -2,7 +2,7 @@
 
 A worker commits a fix it hasn't pushed and leaves a test log on disk, then
 pauses. Before the fix, cleanup deleted its checkout and the resumed worker got
-a fresh clone. After the fix, a requeue keeps the session and its checkout
+a fresh checkout. After the fix, a requeue keeps the session and its checkout
 together, so the resumed worker finds both pieces of work.
 """
 
@@ -27,22 +27,13 @@ EVIDENCE = "checked the fix locally\n"
 def work_then_pause(root, upstream):
     """The worker's commit and log exist only in its own checkout."""
     workspace = root / "worker"
-    git(root, "clone", "--quiet", str(upstream), str(workspace))
+    # Copy the clean local Git repo, including its history, without a transport or shell.
+    shutil.copytree(upstream, workspace)
     (workspace / "fix.txt").write_text("the fix\n", encoding="utf-8")
     git(workspace, "add", "fix.txt")
     git(workspace, "commit", "-qm", "Local fix")
     (workspace / "check.log").write_text(EVIDENCE, encoding="utf-8")
     return {"session_commit": git(workspace, "rev-parse", "HEAD"), "workspace": workspace}
-
-
-def requeue(root, upstream, job, *, keep_workspace):
-    """Where the resumed worker lands."""
-    if keep_workspace:
-        return job["workspace"]
-    shutil.rmtree(job["workspace"])
-    fresh = root / "worker"
-    git(root, "clone", "--quiet", str(upstream), str(fresh))
-    return fresh
 
 
 def what_the_resumed_worker_sees(checkout, job):
@@ -57,9 +48,16 @@ def replay(root, *, keep_workspace):
     upstream.mkdir()
     git(upstream, "init", "-q")
     git(upstream, "commit", "--allow-empty", "-qm", "Starting point")
-    job = work_then_pause(root, upstream)
-    checkout = requeue(root, upstream, job, keep_workspace=keep_workspace)
-    return what_the_resumed_worker_sees(checkout, job)
+    # TemporaryDirectory also handles read-only Git objects on Windows.
+    with TemporaryDirectory(dir=root) as session:
+        job = work_then_pause(Path(session), upstream)
+        if keep_workspace:
+            return what_the_resumed_worker_sees(job["workspace"], job)
+
+    # The original checkout is gone. Only the upstream snapshot survives.
+    fresh = root / "worker"
+    shutil.copytree(upstream, fresh)
+    return what_the_resumed_worker_sees(fresh, job)
 
 
 if __name__ == "__main__":

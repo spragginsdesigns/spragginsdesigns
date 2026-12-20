@@ -26,7 +26,7 @@ Sports research across 14 sports. I used Postgres notifications to push live upd
 <a href="https://www.spragginsdesigns.xyz/work/sureword"><img src="./assets/sureword.webp" width="100%" alt="SureWord Bible study artwork"></a>
 <br><strong><a href="https://sureword.app/">SureWord</a></strong><br>
 I built a Bible study app for web, Android, iPhone, iPad and Mac. The model picks the verses and the server inserts the exact text.
-<br><br><a href="./engineering/sureword-membership">Replay a refund reversal</a>
+<br><br><a href="./engineering/sureword-membership/README.md">Replay a refund reversal</a>
 </td>
 <td width="33%" valign="top">
 <a href="https://www.spragginsdesigns.xyz/work/game-development"><img src="./assets/games.webp" width="100%" alt="Gunmetal Orbit spacecraft"></a>
@@ -45,7 +45,7 @@ I built **[C2](https://www.spragginsdesigns.xyz/work/linecrush#c2)** to connect 
 
 From June 23 through December 19, 2026, the fleet completed **15,348 of 16,712 jobs**. Of those completed jobs, **71.5%** finished on the first attempt and **11,791** had a recorded commit link.
 
-[Follow a subscriber request into an iOS release](./engineering/linecrush-agent-fleet) · [Run the dependency tests](./engineering/linecrush-agent-fleet/test_dependencies.py) · [See the numbers](https://github.com/spragginsdesigns/spraggins-portfolio/blob/b0c087f474281965aadc099cb4868fc12932e9cf/src/data/engineering-record.json#L2426-L2436)
+[Follow a subscriber request into an iOS release](./engineering/linecrush-agent-fleet/README.md) · [Run the dependency tests](./engineering/linecrush-agent-fleet/test_dependencies.py) · [See the numbers](https://github.com/spragginsdesigns/spraggins-portfolio/blob/b0c087f474281965aadc099cb4868fc12932e9cf/src/data/engineering-record.json#L2426-L2436)
 
 ## Open source and developer tools
 
@@ -55,6 +55,6 @@ From June 23 through December 19, 2026, the fleet completed **15,348 of 16,712 j
 
 ## Two more problems I worked on
 
-**[SaveALife CPR](./engineering/savealife-registration)** · Two locations can run the same course on the same day. My Python service on AWS Lambda matches each Bookeo reservation to the right Canadian Red Cross roster, verifies enrollment and emails staff through Amazon SES.
+**[SaveALife CPR](./engineering/savealife-registration/README.md)** · Two locations can run the same course on the same day. My Python service on AWS Lambda matches each Bookeo reservation to the right Canadian Red Cross roster, verifies enrollment and emails staff through Amazon SES.
 
-**[FileSteward AI](./engineering/filesteward-file-review)** · What if another app changes a file after you approve a batch rename? My Kotlin app checks each file again just before writing and reports exactly what it skipped. [Run the four cases](./engineering/filesteward-file-review/test_review.py).
+**[FileSteward AI](./engineering/filesteward-file-review/README.md)** · What if another app changes a file after you approve a batch rename? My Kotlin app checks each file again just before writing and reports exactly what it skipped. [Run the four cases](./engineering/filesteward-file-review/test_review.py).
