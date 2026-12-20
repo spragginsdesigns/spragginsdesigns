@@ -1,6 +1,6 @@
 # LineCrush | Following an agent's work into a release
 
-I built the coding-agent fleet that Jay and I use to maintain LineCrush. Once several agents were working at the same time, the question I wanted to answer from my phone was simple. If an agent said it fixed something, could I see what changed and whether a customer could actually use it?
+I built the coding-agent fleet that Jay and I used to maintain LineCrush. Once several agents were working at the same time, the question I wanted to answer from my phone was simple. If an agent said it fixed something, could I see what changed and whether a customer could actually use it?
 
 ## One feature you can check
 
@@ -17,7 +17,7 @@ Look up version **2.9.0** in the iOS app's version history. The release added fi
 
 I wanted the issue, the run and the evidence in the same place. Moving everything at once would have made the tracker migration a dependency for every job already running. I put an interface in front of the workers first, then imported and checked roughly 19,000 historical issues while the fleet kept shipping.
 
-On November 17, 2026, the fleet had completed 14,111 jobs. Of those, 10,745 had a recorded commit link. A completed job, a linked commit and a released feature answer three different questions. That's why I kept them separate in C2. [Fleet snapshot and published work](https://github.com/spragginsdesigns#shipped) · [How the fleet changed my day-to-day work](https://www.spragginsdesigns.xyz/blog/2026-11-19-linecrush-doesnt-need-me-full-time-anymore)
+From June 23 through December 19, 2026, the fleet completed 15,348 of 16,712 jobs. Of those completed jobs, 10,970 finished on the first attempt and 11,791 had a recorded commit link. A completed job, a linked commit and a released feature answer three different questions. That's why I kept them separate in C2. [December fleet snapshot](https://github.com/spragginsdesigns/spraggins-portfolio/blob/b0c087f474281965aadc099cb4868fc12932e9cf/src/data/engineering-record.json#L2426-L2436) · [How the fleet changed my day-to-day work](https://www.spragginsdesigns.xyz/blog/2026-11-19-linecrush-doesnt-need-me-full-time-anymore)
 
 ## Two failures you can replay
 
