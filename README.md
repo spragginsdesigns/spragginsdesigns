@@ -1,36 +1,36 @@
 [![Austin Spraggins · Senior Software Engineer](./assets/sierra.svg)](https://www.spragginsdesigns.xyz/)
 
 <p align="center">
-  <a href="https://www.spragginsdesigns.xyz/work"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.spragginsdesigns.xyz/resume"><strong>Résumé</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.spragginsdesigns.xyz/blog">Blog</a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/spragginsdesigns/">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="mailto:spragginsdesigns@gmail.com">Email me</a>
+  <a href="https://www.spragginsdesigns.xyz/work"><strong><img src="./assets/icons/portfolio-guide.svg" width="16" height="16" align="center" alt="">&nbsp;Portfolio</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.spragginsdesigns.xyz/resume"><strong><img src="./assets/icons/resume.svg" width="16" height="16" align="center" alt="">&nbsp;Résumé</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.spragginsdesigns.xyz/blog"><img src="./assets/icons/blog.svg" width="16" height="16" align="center" alt="">&nbsp;Blog</a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/spragginsdesigns/"><img src="./assets/icons/linkedin.svg" width="16" height="16" align="center" alt="">&nbsp;LinkedIn</a> &nbsp; · &nbsp;
+  <a href="mailto:spragginsdesigns@gmail.com"><img src="./assets/icons/email.svg" width="16" height="16" align="center" alt="">&nbsp;Email me</a>
 </p>
 
-Hey, I'm Austin. I live in Fresno, California. Before I wrote software for a living, I drove trucks.
+Hey, I'm Austin. I live in Fresno, California. Before I got into software, I was a <img src="./assets/icons/truck.svg" width="15" height="15" align="center" alt="">&nbsp;truck driver.
 
-I went back to school at Clovis Community College, worked on the college website and built client sites at Effycient. Later I taught JavaScript and React at Bitwise. My favorite part was helping someone get their first app working. I still get that excited about building my own.
+I went back to school at <img src="./assets/icons/college.svg" width="15" height="15" align="center" alt="">&nbsp;Clovis Community College, worked on the college website and built client sites at <img src="./assets/icons/web.svg" width="15" height="15" align="center" alt="">&nbsp;Effycient. Later I taught <img src="./assets/icons/javascript.svg" width="15" height="15" align="center" alt="">&nbsp;JavaScript and <img src="./assets/icons/react.svg" width="15" height="15" align="center" alt="">&nbsp;React at <img src="./assets/icons/teaching.svg" width="15" height="15" align="center" alt="">&nbsp;Bitwise. My favorite part was helping someone get their first app working. I still get that excited about building my own.
 
-I took a full-stack job at [Gelateria Del Centro](https://www.spragginsdesigns.xyz/work#gelateria) because I wanted to write code full time. I didn't expect a gelato shop to be where I'd meet my future co-founder, Jay Raynor.
+I took a full-stack job at <a href="https://www.spragginsdesigns.xyz/work#gelateria"><img src="./assets/icons/gelateria.webp" width="18" height="18" align="center" alt="">&nbsp;Gelateria Del Centro</a> because I wanted to write code full time. I didn't expect a gelato shop to be where I'd meet my future co-founder, Jay Raynor.
 
-## What I've built
+## <img src="./assets/icons/built.svg" width="22" height="22" align="center" alt="">&nbsp;What I've built
 
 <a href="https://www.spragginsdesigns.xyz/work/linecrush"><img align="right" width="29%" src="./assets/linecrush.webp" alt="A floodlit stadium at dusk"></a>
 
-### LineCrush
+### <a href="https://www.linecrush.com/"><img src="./assets/icons/linecrush.webp" width="29" height="29" align="center" alt="">&nbsp;LineCrush</a>
 
-Jay brought the sports knowledge. I started the codebase in TypeScript and Python. Together we grew [LineCrush](https://www.linecrush.com/) from a set of searchable player cards into a paid research platform covering 14 sports.
+Jay brought the sports knowledge. I started the codebase in <img src="./assets/icons/typescript.svg" width="15" height="15" align="center" alt="">&nbsp;TypeScript and <img src="./assets/icons/python.svg" width="15" height="15" align="center" alt="">&nbsp;Python. Together we grew LineCrush from a set of searchable player cards into a paid research platform covering 14 sports.
 
-While I was CTO, I learned SwiftUI and Kotlin to bring LineCrush to iOS and Android. With three apps to keep up with, I wanted to be able to tell a subscriber exactly when a feature they asked for reached their phone. I built [C2](https://www.spragginsdesigns.xyz/work/linecrush#c2) to connect those requests to each release.
+While I was CTO, I learned <img src="./assets/icons/swift.svg" width="15" height="15" align="center" alt="">&nbsp;SwiftUI and <img src="./assets/icons/kotlin.svg" width="15" height="15" align="center" alt="">&nbsp;Kotlin to bring LineCrush to <img src="./assets/icons/apple.svg" width="15" height="15" align="center" alt="">&nbsp;iOS and <img src="./assets/icons/android.svg" width="15" height="15" align="center" alt="">&nbsp;Android. With three apps to keep up with, I wanted to be able to tell a subscriber exactly when a feature they asked for reached their phone. I built <a href="https://www.spragginsdesigns.xyz/work/linecrush#c2"><img src="./assets/icons/c2.svg" width="18" height="18" align="center" alt="">&nbsp;C2</a> to connect those requests to each release.
 
 <br clear="all">
 
 <a href="https://www.spragginsdesigns.xyz/work/sureword"><img align="right" width="29%" src="./assets/sureword.webp" alt="Sunlight falling across an open Bible"></a>
 
-### SureWord
+### <a href="https://sureword.app/"><img src="./assets/icons/sureword.webp" width="29" height="29" align="center" alt="">&nbsp;SureWord</a>
 
-My faith in Jesus Christ is why I built [SureWord](https://sureword.app/). I wanted to help people take what they read in the Bible and apply it to what they're going through that day.
+My faith in Jesus Christ is why I built SureWord. I wanted to help people take what they read in the Bible and apply it to what they're going through that day.
 
 At first, you asked the AI a question and got an answer. Then I realized how much of Bible study happens *after* the answer. Now you can open a verse in context, follow a cross-reference and save a thought right beside the passage. You can even dictate that note from your watch.
 
@@ -38,59 +38,59 @@ At first, you asked the AI a question and got an answer. Then I realized how muc
 
 <a href="https://www.spragginsdesigns.xyz/work/game-development"><img align="right" width="29%" src="./assets/games.webp" alt="A mining ship among the asteroids"></a>
 
-### Gunmetal Orbit
+### <a href="https://store.steampowered.com/app/4975430"><img src="./assets/icons/gunmetal-orbit.webp" width="29" height="29" align="center" alt="">&nbsp;Gunmetal Orbit</a>
 
-I'd always wanted to make a game. The first version I played on my Steam Deck came down to one decision. *Do I take this ore back to the station or risk another wave to bring home more?*
+I'd always wanted to make a game. The first version I played on my <img src="./assets/icons/react-steam-deck.svg" width="15" height="15" align="center" alt="">&nbsp;Steam Deck came down to one decision. *Do I take this ore back to the station or risk another wave to bring home more?*
 
-I built [Gunmetal Orbit](https://store.steampowered.com/app/4975430) in Godot and took it from first playable build to Steam in 67 days. Bringing it to [iPhone and iPad](https://apps.apple.com/app/id6835639113) taught me how much the controls shape the game. Now you drag to fly and have just three buttons for special moves.
+I built Gunmetal Orbit in <img src="./assets/icons/godot.svg" width="15" height="15" align="center" alt="">&nbsp;Godot and took it from first playable build to <img src="./assets/icons/steam.svg" width="15" height="15" align="center" alt="">&nbsp;Steam in 67 days. Bringing it to <a href="https://apps.apple.com/app/id6835639113"><img src="./assets/icons/apple.svg" width="15" height="15" align="center" alt="">&nbsp;iPhone and iPad</a> taught me how much the controls shape the game. Now you drag to fly and have just three buttons for special moves.
 
 <br clear="all">
 
-## Tools I use and share
+## <img src="./assets/icons/tools.svg" width="22" height="22" align="center" alt="">&nbsp;Tools I use and share
 
-I kept closing Chrome windows and finding all the tab groups still sitting in my bookmarks bar. That's how [Tab Sweep](https://github.com/spragginsdesigns/tab-sweep) started. I built [FileSteward AI](https://www.spragginsdesigns.xyz/work/independent#filesteward) for a similar reason. I wanted help organizing receipts on Android, and I wanted the final say over every rename.
+I kept closing <img src="./assets/icons/chrome.svg" width="15" height="15" align="center" alt="">&nbsp;Chrome windows and finding all the tab groups still sitting in my bookmarks bar. That's how <a href="https://github.com/spragginsdesigns/tab-sweep"><img src="./assets/icons/tab-sweep.webp" width="21" height="21" align="center" alt="">&nbsp;Tab Sweep</a> started. I built <a href="https://www.spragginsdesigns.xyz/work/independent#filesteward"><img src="./assets/icons/filesteward.svg" width="21" height="21" align="center" alt="">&nbsp;FileSteward AI</a> for a similar reason. I wanted help organizing receipts on <img src="./assets/icons/android.svg" width="15" height="15" align="center" alt="">&nbsp;Android, and I wanted the final say over every rename.
 
-I use [tty7](https://github.com/l0ng-ai/tty7) on both Windows and Mac. When I'm running several coding agents, I want to jump straight to the one that's been waiting longest for my input. I added a [keyboard shortcut](https://github.com/l0ng-ai/tty7/pull/1164) for that. It's one of [five Rust contributions](https://github.com/l0ng-ai/tty7/pulls?q=is%3Apr+author%3Aspragginsdesigns+is%3Amerged) the maintainers merged.
+I use <a href="https://github.com/l0ng-ai/tty7"><img src="./assets/icons/tty7.svg" width="21" height="21" align="center" alt="">&nbsp;tty7</a> on both <img src="./assets/icons/windows.svg" width="15" height="15" align="center" alt="">&nbsp;Windows and <img src="./assets/icons/apple.svg" width="15" height="15" align="center" alt="">&nbsp;Mac. When I'm running several coding agents, I want to jump straight to the one that's been waiting longest for my input. I added a <a href="https://github.com/l0ng-ai/tty7/pull/1164"><img src="./assets/icons/shortcut.svg" width="15" height="15" align="center" alt="">&nbsp;keyboard shortcut</a> for that. It's one of <a href="https://github.com/l0ng-ai/tty7/pulls?q=is%3Apr+author%3Aspragginsdesigns+is%3Amerged"><img src="./assets/icons/rust.svg" width="15" height="15" align="center" alt="">&nbsp;five Rust contributions</a> the maintainers merged.
 
-## More of my work
+## <img src="./assets/icons/work.svg" width="22" height="22" align="center" alt="">&nbsp;More of my work
 
 <details>
-<summary><strong>Client work and community projects</strong></summary>
+<summary><img src="./assets/icons/projects.svg" width="18" height="18" align="center" alt="">&nbsp;<strong>Client work and community projects</strong></summary>
 
-Working with small businesses taught me to ask what happens after I hand over the site. At [Two Cities Off Road](https://twocitiesoffroad.com/), the owner can update the parts catalog and see when the changes are live. For [SaveALife CPR](./engineering/savealife-registration/README.md), I built a Python service on AWS Lambda that gets students from a Bookeo reservation onto the right Canadian Red Cross roster.
+Working with small businesses taught me to ask what happens after I hand over the site. At <a href="https://twocitiesoffroad.com/"><img src="./assets/icons/two-cities.webp" width="18" height="18" align="center" alt="">&nbsp;Two Cities Off Road</a>, the owner can update the parts catalog and see when the changes are live. For <a href="./engineering/savealife-registration/README.md"><img src="./assets/icons/savealife.webp" width="18" height="18" align="center" alt="">&nbsp;SaveALife CPR</a>, I built a <img src="./assets/icons/python.svg" width="15" height="15" align="center" alt="">&nbsp;Python service on <img src="./assets/icons/aws-lambda.svg" width="15" height="15" align="center" alt="">&nbsp;AWS Lambda that gets students from a <img src="./assets/icons/bookeo.svg" width="15" height="15" align="center" alt="">&nbsp;Bookeo reservation onto the right <img src="./assets/icons/roster.svg" width="15" height="15" align="center" alt="">&nbsp;Canadian Red Cross roster.
 
-I also worked on [Constrong](https://www.spragginsdesigns.xyz/work#constrong) with Jay, built a booking inquiry page for [H.O.E INK](https://www.spragginsdesigns.xyz/work#hoe-ink) and made [BluffStuff](https://www.spragginsdesigns.xyz/work#bluffstuff) for neighbors to plan events. [FormUp](https://www.spragginsdesigns.xyz/work#formup) gives youth soccer coaches a place to assess players and share rosters with families.
+I also worked on <a href="https://www.spragginsdesigns.xyz/work#constrong"><img src="./assets/icons/constrong.webp" width="18" height="18" align="center" alt="">&nbsp;Constrong</a> with Jay, built a booking inquiry page for <a href="https://www.spragginsdesigns.xyz/work#hoe-ink"><img src="./assets/icons/hoe-ink.png" width="18" height="18" align="center" alt="">&nbsp;H.O.E INK</a> and made <a href="https://www.spragginsdesigns.xyz/work#bluffstuff"><img src="./assets/icons/bluffstuff.webp" width="18" height="18" align="center" alt="">&nbsp;BluffStuff</a> for neighbors to plan events. <a href="https://www.spragginsdesigns.xyz/work#formup"><img src="./assets/icons/formup.webp" width="18" height="18" align="center" alt="">&nbsp;FormUp</a> gives youth soccer coaches a place to assess players and share rosters with families.
 
 </details>
 
 <details>
-<summary><strong>Developer tools and open source</strong></summary>
+<summary><img src="./assets/icons/dev.svg" width="18" height="18" align="center" alt="">&nbsp;<strong>Developer tools and open source</strong></summary>
 
-I published MCP servers for [Neon Postgres](https://github.com/spragginsdesigns/neon-pg-mcp-server) and [Perplexity](https://github.com/spragginsdesigns/perplexity-mcp-server) so I could check a database schema or search the web from an assistant. For game previews, I drew a Steam Deck in SVG and turned its screen into a [React component](https://github.com/spragginsdesigns/react-steam-deck).
+I published <img src="./assets/icons/mcp.svg" width="15" height="15" align="center" alt="">&nbsp;MCP servers for <a href="https://github.com/spragginsdesigns/neon-pg-mcp-server"><img src="./assets/icons/neon-mcp.svg" width="18" height="18" align="center" alt="">&nbsp;Neon Postgres</a> and <a href="https://github.com/spragginsdesigns/perplexity-mcp-server"><img src="./assets/icons/perplexity.svg" width="18" height="18" align="center" alt="">&nbsp;Perplexity</a> so I could check a database schema or search the web from an assistant. For game previews, I drew a Steam Deck in SVG and turned its screen into a <a href="https://github.com/spragginsdesigns/react-steam-deck"><img src="./assets/icons/react-steam-deck.svg" width="18" height="18" align="center" alt="">&nbsp;React component</a>.
 
-- **Writing and documentation** · [TreeMapMD](https://www.spragginsdesigns.xyz/work#treemapmd) · [AI Docs Digest](https://www.spragginsdesigns.xyz/work#docs-digest) · [DocMagic](https://www.spragginsdesigns.xyz/work#docmagic)
-- **Search and prompts** · [Perplexity CLI](https://www.spragginsdesigns.xyz/work#perplexity-cli) · [AI Prompt Perfector](https://www.spragginsdesigns.xyz/work#prompt-perfector) · [Ask about Austin](https://www.spragginsdesigns.xyz/work#portfolio-guide)
-- **Personal utilities** · [SpotlistMD](https://www.spragginsdesigns.xyz/work#spotlistmd) · [Unofficial 1Password icons](https://www.spragginsdesigns.xyz/work#item-icons)
-
-</details>
-
-<details>
-<summary><strong>Games, VR and interactive stories</strong></summary>
-
-I spent four days building [Cut Loose](https://www.spragginsdesigns.xyz/work#cut-loose) in Unreal. The player slows time and cuts through scenery to escape. For [Seven Days](https://www.spragginsdesigns.xyz/work#seven-days), I wanted to see what you could create in a VR garden with just your hands.
-
-Our team also brought [LitRPG](https://www.spragginsdesigns.xyz/work#litrpg) to iPhone, where you speak your choices out loud. [GLOVR](https://www.spragginsdesigns.xyz/work#glovr) is Jay's Quest project for learning LED gloving tricks.
+- **Writing and documentation** · <a href="https://www.spragginsdesigns.xyz/work#treemapmd"><img src="./assets/icons/treemapmd.webp" width="18" height="18" align="center" alt="">&nbsp;TreeMapMD</a> · <a href="https://www.spragginsdesigns.xyz/work#docs-digest"><img src="./assets/icons/docs-digest.webp" width="18" height="18" align="center" alt="">&nbsp;AI Docs Digest</a> · <a href="https://www.spragginsdesigns.xyz/work#docmagic"><img src="./assets/icons/docmagic.webp" width="18" height="18" align="center" alt="">&nbsp;DocMagic</a>
+- **Search and prompts** · <a href="https://www.spragginsdesigns.xyz/work#perplexity-cli"><img src="./assets/icons/perplexity.svg" width="18" height="18" align="center" alt="">&nbsp;Perplexity CLI</a> · <a href="https://www.spragginsdesigns.xyz/work#prompt-perfector"><img src="./assets/icons/prompt-perfector.webp" width="18" height="18" align="center" alt="">&nbsp;AI Prompt Perfector</a> · <a href="https://www.spragginsdesigns.xyz/work#portfolio-guide"><img src="./assets/icons/portfolio-guide.svg" width="18" height="18" align="center" alt="">&nbsp;Ask about Austin</a>
+- **Personal utilities** · <a href="https://www.spragginsdesigns.xyz/work#spotlistmd"><img src="./assets/icons/spotlistmd.webp" width="18" height="18" align="center" alt="">&nbsp;SpotlistMD</a> · <a href="https://www.spragginsdesigns.xyz/work#item-icons"><img src="./assets/icons/item-icons.svg" width="18" height="18" align="center" alt="">&nbsp;Unofficial 1Password icons</a>
 
 </details>
 
 <details>
-<summary><strong>Other apps, prototypes and experiments</strong></summary>
+<summary><img src="./assets/icons/games.svg" width="18" height="18" align="center" alt="">&nbsp;<strong>Games, VR and interactive stories</strong></summary>
 
-I built the first Chrome version of [LineCrush Scout](https://www.spragginsdesigns.xyz/work#scout) so you could highlight a player's name and look them up while reading an article. I also worked on team notifications at [Gievs](https://www.spragginsdesigns.xyz/work#gievs).
+I spent four days building <a href="https://www.spragginsdesigns.xyz/work#cut-loose"><img src="./assets/icons/cut-loose.webp" width="18" height="18" align="center" alt="">&nbsp;Cut Loose</a> in <img src="./assets/icons/unreal.svg" width="15" height="15" align="center" alt="">&nbsp;Unreal. The player slows time and cuts through scenery to escape. For <a href="https://www.spragginsdesigns.xyz/work#seven-days"><img src="./assets/icons/seven-days.svg" width="18" height="18" align="center" alt="">&nbsp;Seven Days</a>, I wanted to see what you could create in a VR garden with just your hands.
 
-- [Study Buddy](https://www.spragginsdesigns.xyz/work#study-buddy) breaks a problem into smaller questions for students.
-- [Sideline](https://www.spragginsdesigns.xyz/work#sideline) explores team dues in a PayPal sandbox. [Clearline](https://www.spragginsdesigns.xyz/work#clearline) uses fictional data to explore a public health dashboard.
-- [Ghostcount](https://www.spragginsdesigns.xyz/work#ghostcount) compares ledger balances with the assets behind them. [Proof Market](https://www.spragginsdesigns.xyz/work#proof-market) and [Jury Swarm](https://www.spragginsdesigns.xyz/work#jury-swarm) explore what happens when automated reviewers disagree.
+Our team also brought <a href="https://www.spragginsdesigns.xyz/work#litrpg"><img src="./assets/icons/litrpg.webp" width="18" height="18" align="center" alt="">&nbsp;LitRPG</a> to <img src="./assets/icons/apple.svg" width="15" height="15" align="center" alt="">&nbsp;iPhone, where you speak your choices out loud. <a href="https://www.spragginsdesigns.xyz/work#glovr"><img src="./assets/icons/glovr.webp" width="18" height="18" align="center" alt="">&nbsp;GLOVR</a> is Jay's Quest project for learning LED gloving tricks.
+
+</details>
+
+<details>
+<summary><img src="./assets/icons/experiments.svg" width="18" height="18" align="center" alt="">&nbsp;<strong>Other apps, prototypes and experiments</strong></summary>
+
+I built the first <img src="./assets/icons/chrome.svg" width="15" height="15" align="center" alt="">&nbsp;Chrome version of <a href="https://www.spragginsdesigns.xyz/work#scout"><img src="./assets/icons/scout.webp" width="18" height="18" align="center" alt="">&nbsp;LineCrush Scout</a> so you could highlight a player's name and look them up while reading an article. I also worked on team notifications at <a href="https://www.spragginsdesigns.xyz/work#gievs"><img src="./assets/icons/gievs.webp" width="18" height="18" align="center" alt="">&nbsp;Gievs</a>.
+
+- <a href="https://www.spragginsdesigns.xyz/work#study-buddy"><img src="./assets/icons/study-buddy.webp" width="18" height="18" align="center" alt="">&nbsp;Study Buddy</a> breaks a problem into smaller questions for students.
+- <a href="https://www.spragginsdesigns.xyz/work#sideline"><img src="./assets/icons/sideline.svg" width="18" height="18" align="center" alt="">&nbsp;Sideline</a> explores team dues in a PayPal sandbox. <a href="https://www.spragginsdesigns.xyz/work#clearline"><img src="./assets/icons/clearline.svg" width="18" height="18" align="center" alt="">&nbsp;Clearline</a> uses fictional data to explore a public health dashboard.
+- <a href="https://www.spragginsdesigns.xyz/work#ghostcount"><img src="./assets/icons/ghostcount.svg" width="18" height="18" align="center" alt="">&nbsp;Ghostcount</a> compares ledger balances with the assets behind them. <a href="https://www.spragginsdesigns.xyz/work#proof-market"><img src="./assets/icons/proof-market.svg" width="18" height="18" align="center" alt="">&nbsp;Proof Market</a> and <a href="https://www.spragginsdesigns.xyz/work#jury-swarm"><img src="./assets/icons/jury-swarm.svg" width="18" height="18" align="center" alt="">&nbsp;Jury Swarm</a> explore what happens when automated reviewers disagree.
 
 </details>
 
@@ -99,7 +99,7 @@ I built the first Chrome version of [LineCrush Scout](https://www.spragginsdesig
 I'm looking for a full-time engineering role where I can keep building, work directly with the people using the product and learn from the engineers around me.
 
 <p align="center">
-  <strong><a href="mailto:spragginsdesigns@gmail.com">Get in touch</a></strong> &nbsp; · &nbsp;
-  <a href="https://www.spragginsdesigns.xyz/work">Browse the full portfolio</a> &nbsp; · &nbsp;
-  <a href="https://www.spragginsdesigns.xyz/resume">Read my résumé</a>
+  <strong><a href="mailto:spragginsdesigns@gmail.com"><img src="./assets/icons/email.svg" width="16" height="16" align="center" alt="">&nbsp;Get in touch</a></strong> &nbsp; · &nbsp;
+  <a href="https://www.spragginsdesigns.xyz/work"><img src="./assets/icons/portfolio-guide.svg" width="16" height="16" align="center" alt="">&nbsp;Browse the full portfolio</a> &nbsp; · &nbsp;
+  <a href="https://www.spragginsdesigns.xyz/resume"><img src="./assets/icons/resume.svg" width="16" height="16" align="center" alt="">&nbsp;Read my résumé</a>
 </p>
