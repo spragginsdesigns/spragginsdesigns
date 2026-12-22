@@ -1,8 +1,8 @@
 # LineCrush | Why one search took 1.6 seconds
 
-Jay told me search on LineCrush sometimes felt broken. The PostgreSQL query plan (`EXPLAIN ANALYZE`) showed a join that was rescanning the whole players table for every post in the results. Without that join, the posts came back in about 7 milliseconds. [LineCrush case study](https://www.spragginsdesigns.xyz/work/linecrush)
+Jay told me search on LineCrush sometimes felt broken. The PostgreSQL query plan (`EXPLAIN ANALYZE`) showed a join that was rescanning the whole players table for every post in the results. In the plan, the join took about 775 milliseconds. Without it, the posts query took about 7. [LineCrush case study](https://www.spragginsdesigns.xyz/work/linecrush)
 
-I took the player lookup out of the main query. The server now reads the posts first, collects the players they mention, and finds them in up to two indexed lookups. One search went from about 1.6 seconds to 0.7. I measured that on my machine against the production database, three runs each way.
+I took the player lookup out of the main query. The server now reads the posts first, collects the players they mention, and finds them in up to two indexed lookups. Those are database times. End to end, one text search went from about 1.6 seconds to 0.7. I measured that on my machine against the production database, three runs each way.
 
 The same join had a second problem. When a post had no player ID, it matched on the name alone, and some players in different sports share a name, so a post could link to the wrong person. The new lookup uses the sport too.
 
