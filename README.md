@@ -55,14 +55,14 @@ Each one covers a problem from work I shipped. The source for those products is 
 | Walkthrough | The problem | Run it |
 | --- | --- | --- |
 | [Slow search](./engineering/slow-search/README.md) | A join rescanned a whole table for every result and sometimes linked the wrong player. | Python |
-| [Reversed refunds](./engineering/sureword-membership/README.md) | Apple reversed a refund and the customer stayed on the free plan. | Node.js |
+| [Reversed refunds](./engineering/sureword-membership/README.md) | After Apple reversed a refund, a customer could stay on the free plan. | Node.js |
 | [Interrupted agent work](./engineering/linecrush-agent-fleet/README.md) | A paused coding agent came back without its commit, and blocked jobs never started. | Python and Git |
 | [Files that change after review](./engineering/filesteward-file-review/README.md) | You approve a rename, then another app edits the file. | Python |
 | [Bookings to course rosters](./engineering/savealife-registration/README.md) | A client's registration portal changed how it signed in and took registrations. | Write-up only |
 
 ## Open source
 
-- <img src="./assets/icons/tty7.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;**[tty7](https://github.com/l0ng-ai/tty7)**. Someone else's Rust terminal for coding agents, which I use on Windows and Mac. The maintainers have merged [five of my pull requests](https://github.com/l0ng-ai/tty7/pulls?q=is%3Apr+author%3Aspragginsdesigns+is%3Amerged), including [a shortcut to the agent that's been waiting longest](https://github.com/l0ng-ai/tty7/pull/1164).
+- <img src="./assets/icons/tty7.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;**[tty7](https://github.com/l0ng-ai/tty7)**. Someone else's Rust terminal for coding agents, which I use on Windows and Mac. They've merged [five of my pull requests](https://github.com/l0ng-ai/tty7/pulls?q=is%3Apr+author%3Aspragginsdesigns+is%3Amerged), including [a shortcut to the agent that's been waiting longest](https://github.com/l0ng-ai/tty7/pull/1164).
 - <img src="./assets/icons/tab-sweep.webp" width="18" height="18" align="absmiddle" alt="">&nbsp;**[Tab Sweep](https://github.com/spragginsdesigns/tab-sweep)**. A Chrome extension that clears the tab groups coding agents leave behind.
 - <img src="./assets/icons/react-steam-deck.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;**[react-steam-deck](https://github.com/spragginsdesigns/react-steam-deck)**. A React component that puts your game on a Steam Deck's screen, with no dependencies.
 - <img src="./assets/icons/neon-mcp.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;**[Neon Postgres MCP server](https://github.com/spragginsdesigns/neon-pg-mcp-server)**. Lets an AI assistant inspect and query several databases, with read-only queries kept apart from writes.

@@ -1,6 +1,6 @@
 # LineCrush | Why one search took 1.6 seconds
 
-Jay told me search on LineCrush sometimes felt broken. I ran `EXPLAIN ANALYZE` in PostgreSQL and found a join that was rescanning the whole players table for every post in the results. Without that join, the posts came back in about 7 milliseconds. [LineCrush case study](https://www.spragginsdesigns.xyz/work/linecrush)
+Jay told me search on LineCrush sometimes felt broken. The PostgreSQL query plan (`EXPLAIN ANALYZE`) showed a join that was rescanning the whole players table for every post in the results. Without that join, the posts came back in about 7 milliseconds. [LineCrush case study](https://www.spragginsdesigns.xyz/work/linecrush)
 
 I took the player lookup out of the main query. The server now reads the posts first, collects the players they mention, and finds them in up to two indexed lookups. One search went from about 1.6 seconds to 0.7. I measured that on my machine against the production database, three runs each way.
 
@@ -34,6 +34,6 @@ I count instructions because a timer gives a different answer on every laptop. Y
 
 ## What this leaves out
 
-I wrote this model for the walkthrough, with made-up names and SQLite in place of PostgreSQL. It shows the shape of the problem and the fix. The 1.6 and 0.7 second figures come from the real change, and this example doesn't reproduce them.
+This is a small model built for the walkthrough, with made-up names and SQLite in place of PostgreSQL. It shows the shape of the problem and the fix. The 1.6 and 0.7 second figures come from the real change, and this example doesn't reproduce them.
 
 That change didn't finish the job either. Another filter in the same search still scanned a table for some queries, so I left that for a separate fix. [The query and the lookups](./search.py) · [Tests](./test_search.py)
