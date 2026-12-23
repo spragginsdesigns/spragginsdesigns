@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="title">
-<title id="title">Austin Spraggins · Senior Software Engineer</title>
+<title id="title">Austin Spraggins · Software Engineer</title>
 <defs>
   <radialGradient id="sky" cx="76%" cy="77%" r="56%" gradientTransform="translate(0 -.77) scale(1 2)">
     <stop stop-color="#ffce79"/><stop offset=".19" stop-color="#d67d4b"/><stop offset=".43" stop-color="#554054"/><stop offset=".74" stop-color="#14263a"/><stop offset="1" stop-color="#091521"/>
@@ -22,6 +22,6 @@
 <rect width="1200" height="240" fill="url(#shade)"/>
 <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
  <text x="50" y="113" font-size="58" font-weight="700" fill="#fffaf0" letter-spacing="-1.8">Austin Spraggins</text>
- <text x="53" y="160" font-size="29" font-weight="500" fill="#ffce85">Senior Software Engineer</text>
+ <text x="53" y="160" font-size="29" font-weight="500" fill="#ffce85">Software Engineer</text>
 </g>
 </svg>

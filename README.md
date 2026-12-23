@@ -1,8 +1,8 @@
-[![Austin Spraggins · Senior Software Engineer](./assets/sierra.svg)](https://www.spragginsdesigns.xyz/)
+[![Austin Spraggins · Software Engineer](./assets/sierra.svg)](https://www.spragginsdesigns.xyz/)
 
 # Austin Spraggins
 
-**Senior Software Engineer | Full-Stack & Applied AI | TypeScript, Python, React, PostgreSQL | Co-Founder at LineCrush**
+**Software Engineer | Full-Stack & Applied AI | TypeScript, Python, React, PostgreSQL | Co-Founder at LineCrush**
 
 I build, run and debug production software in TypeScript, Python, React and PostgreSQL. I joined LineCrush as Senior Software Engineer, became CTO and stayed hands-on across web, native mobile, real-time data and billing. I also built the coding-agent platform we used to ship it, including crash recovery and release checks.
 
